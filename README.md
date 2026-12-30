@@ -102,9 +102,9 @@ In this skill set, **all 100 prompts are embedded as invisible execution engines
 
 **Rubia Naseem** — CRM & Marketing Automation Manager with 12+ years of experience across HubSpot, Salesforce, and marketing automation.
 
-- 🌐 [rubianaseem.com](https://rubianaseem.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/rubia-naseem/)
-- 📰 LinkedIn Newsletter: [Automate Anything](https://www.linkedin.com/newsletters/)
+- [rubianaseem.com](https://rubianaseem.com)
+- [LinkedIn](https://www.linkedin.com/in/rubia-naseem/)
+- Substack Newsletter: [Automate Anything](https://rubia.substack.com/)
 
 ---
 
